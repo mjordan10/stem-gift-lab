@@ -1,4 +1,4 @@
-# STEM Gift Lab (working name)
+# STEM Gift Lab
 
 Draft static site: gift guides for kids' coding robots, STEM kits and AI learning kits, sorted by age. It is built to earn from Amazon Associates (Toys category) and, later, display ads.
 

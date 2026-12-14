@@ -4,8 +4,9 @@ These are steps only the site owner can do. Nothing here has been done yet.
 
 ## 1. Domain
 
-- [ ] Choose a final site name (STEM Gift Lab is a working name).
-- [ ] Buy the domain from a registrar you trust.
+- [x] Site name chosen: STEM Gift Lab (Dec 14, 2026).
+- [ ] Buy stemgiftlab.com (main site), codingrobotgifts.com and stemgiftguide.com.
+- [ ] At the registrar, set codingrobotgifts.com and stemgiftguide.com to forward (301) to https://stemgiftlab.com. GitHub Pages serves one custom domain per repo.
 - [ ] Turn on domain privacy and auto-renew.
 
 ## 2. GitHub Pages
