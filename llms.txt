@@ -1,0 +1,17 @@
+# STEM Gift Lab
+
+> STEM Gift Lab (stemgiftlab.com) has gift guides for parents and grandparents choosing coding robots and STEM kits, organized by age. Every age range and spec comes from the maker's own product page, with sources and dates on each guide. Written by Michael Jordan, a parent who works in technology.
+
+## Pages
+- [STEM Gift Lab](https://stemgiftlab.com/): Gift guides for kids' coding robots, STEM kits and AI learning kits, sorted by age, with sources for every pick.
+
+## Guides
+- [AI and Coding Kits for Kids Ages 11 to 14](https://stemgiftlab.com/guides/ai-and-coding-kits-ages-11-14.html): AI and coding kits for kids ages 11 to 14: robots and boards that teach Python, machine learning and more, with sources.
+- [Coding Robots for Kids Ages 5 to 7](https://stemgiftlab.com/guides/coding-robots-ages-5-7.html): Coding robots and screen-free coding sets for kids ages 5 to 7, with each maker's stated age range and sources.
+- [Coding Robots for Kids Ages 8 to 10](https://stemgiftlab.com/guides/coding-robots-ages-8-10.html): Coding robots for kids ages 8 to 10 that move from block coding toward Python and JavaScript, with sources.
+
+## About the site
+- [About](https://stemgiftlab.com/about.html): Who writes STEM Gift Lab, how AI helps with research, and where family experience comes in.
+- [Disclosure](https://stemgiftlab.com/disclosure.html): How STEM Gift Lab makes money, including the Amazon Associates statement.
+- [How we pick](https://stemgiftlab.com/how-we-pick.html): How STEM Gift Lab chooses and describes coding robots, STEM kits and AI kits.
+- [Privacy policy](https://stemgiftlab.com/privacy.html): What STEM Gift Lab collects and what it doesn't: no accounts, no analytics or ad cookies yet, and how affiliate links work.

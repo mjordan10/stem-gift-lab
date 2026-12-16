@@ -5,8 +5,8 @@ These are steps only the site owner can do. Nothing here has been done yet.
 ## 1. Domain
 
 - [x] Site name chosen: STEM Gift Lab (Dec 14, 2026).
-- [ ] Buy stemgiftlab.com (main site), codingrobotgifts.com and stemgiftguide.com.
-- [ ] At the registrar, set codingrobotgifts.com and stemgiftguide.com to forward (301) to https://stemgiftlab.com. GitHub Pages serves one custom domain per repo.
+- [x] (Dec 16) Buy stemgiftlab.com (main site), codingrobotgifts.com and stemgiftguide.com.
+- [x] (Dec 16) At the registrar, set codingrobotgifts.com and stemgiftguide.com to forward (301) to https://stemgiftlab.com. GitHub Pages serves one custom domain per repo.
 - [ ] Turn on domain privacy and auto-renew.
 
 ## 2. GitHub Pages
@@ -46,7 +46,7 @@ These are steps only the site owner can do. Nothing here has been done yet.
   `grep -rln 'name="robots" content="noindex"' --include=*.html .`
 - [ ] Remove the yellow "Draft" banner from every page.
 - [ ] Remove the draft-only click handler in assets/site.js once all buy buttons have real links.
-- [ ] Add a `sitemap.xml` and a `robots.txt` that points to it.
+- [x] (Dec 16) Add a `sitemap.xml` and a `robots.txt` that points to it.
 
 ## 7. Google Search Console
 
@@ -58,9 +58,12 @@ These are steps only the site owner can do. Nothing here has been done yet.
 
 - [ ] Create a GA4 property and web data stream.
 - [ ] Add the GA4 tag to every page. This adds an external script, so update the README note on external scripts.
-- [ ] Add a privacy policy page that covers analytics, cookies and affiliate links, and add a cookie notice if your audience or laws require one.
+- [x] (Dec 16) privacy.html added; update it before analytics or ads go on. Add a privacy policy page that covers analytics, cookies and affiliate links, and add a cookie notice if your audience or laws require one.
 
 ## 9. Later: display ads
 
 - [ ] Apply to an ad network once traffic meets its minimums.
 - [ ] Update disclosure.html and the privacy policy when ads go live.
+
+
+SEO setup and the content queue are in SEO-PLAN.md.
