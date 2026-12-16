@@ -20,7 +20,7 @@ These are steps only the site owner can do. Nothing here has been done yet.
 
 ## 3. Author details
 
-- [ ] Replace every `AUTHOR_NAME` with your name or pen name:
+- [x] (Dec 16) Name set to Michael Jordan. Still to do: bio and contact. Replace every `AUTHOR_NAME` with your name or pen name:
   `grep -rn AUTHOR_NAME --include=*.html .`
 - [ ] Write the short bio on about.html (replace the owner-input box). Do not name your children.
 - [ ] Add a contact method to disclosure.html.
