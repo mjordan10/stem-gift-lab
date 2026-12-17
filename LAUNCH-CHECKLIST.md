@@ -27,7 +27,7 @@ These are steps only the site owner can do. Nothing here has been done yet.
 
 ## 4. Owner notes on products
 
-- [ ] For each product card, replace the `owner-input` box with your own note, or delete it if your family hasn't used the product.
+- [x] (Dec 17) Empty owner-input boxes removed at launch. Add your own note to any product your family has used.
 - [ ] Add `<span class="badge-family">Tested by our family</span>` to products your family has used.
 - [ ] Re-check every product against its maker page and update the "read" dates.
 
@@ -36,16 +36,16 @@ These are steps only the site owner can do. Nothing here has been done yet.
 - [ ] Apply to the Amazon Associates program yourself. Check the current Operating Agreement and program policies, including the rules on how links and disclosures must appear.
 - [ ] Amazon reviews new accounts after they make qualifying sales within a set window. Check the current terms so the account isn't closed before review.
 - [ ] Commission for Toys was 3% per Amazon's rate page when this draft was made: https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ/ . Rates can change.
-- [ ] Replace each `href="#"` buy button with your Associates link, and remove `data-affiliate="TODO"`. Keep `rel="sponsored nofollow"`.
+- [ ] Replace each buy button's link with your Associates link (Dec 17: they point to each maker's page for now; find them with `grep -rn 'data-affiliate="maker"' .`). Change `rel` to `sponsored nofollow` and `data-affiliate` to `amazon`.
 - [ ] Do not add prices to the pages unless you follow Amazon's rules for showing them.
 - [ ] Keep the statement "As an Amazon Associate I earn from qualifying purchases." on the site (it's in every footer and on disclosure.html).
 
 ## 6. Go live
 
-- [ ] Remove `<meta name="robots" content="noindex">` from every page:
+- [x] (Dec 17) Remove `<meta name="robots" content="noindex">` from every page:
   `grep -rln 'name="robots" content="noindex"' --include=*.html .`
-- [ ] Remove the yellow "Draft" banner from every page.
-- [ ] Remove the draft-only click handler in assets/site.js once all buy buttons have real links.
+- [x] (Dec 17) Remove the yellow "Draft" banner from every page.
+- [x] (Dec 17) Remove the draft-only click handler in assets/site.js.
 - [x] (Dec 16) Add a `sitemap.xml` and a `robots.txt` that points to it.
 
 ## 7. Google Search Console
