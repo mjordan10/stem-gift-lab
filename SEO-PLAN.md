@@ -10,13 +10,26 @@ Search volumes below are not checked yet. Check them in Search Console once the 
 - sitemap.xml, robots.txt, llms.txt, privacy.html and 404.html.
 - IndexNow: `.github/workflows/indexnow.yml` pings Bing and others after every Pages deploy, and skips pages that still have a noindex tag.
 
-## Before indexing (go-live switch)
-1. Amazon Associates links on the buy buttons (LAUNCH-CHECKLIST.md step 5), or the buttons point to each maker's product page until then.
-2. Replace or remove each "Author's note needed" box. Mark products your family has used with "Tested by our family".
-3. Remove the noindex tag and the draft banner from every page.
-4. Search Console Domain property for stemgiftlab.com (DNS TXT record in Porkbun), submit the sitemap, request indexing for each guide.
-5. Bing Webmaster Tools: import from Search Console.
-6. GA4 through Google Tag Manager, as on whewbiks.com. Update privacy.html first.
+## Launch status (Dec 17, 2026)
+Live at https://stemgiftlab.com on GitHub Pages, open to search engines. Buy buttons link to each maker's own product page until Amazon Associates links are added. codingrobotgifts.com and stemgiftguide.com forward here.
+
+Still to do:
+1. Search Console Domain property for stemgiftlab.com; Claude adds the TXT record in Porkbun. Submit the sitemap and request indexing for each guide.
+2. Bing Webmaster Tools: import from Search Console.
+3. GA4 through Google Tag Manager, as on whewbiks.com. Update privacy.html first.
+4. Add STEM Gift Lab to the Amazon Associates account and swap the buy buttons to tagged links (LAUNCH-CHECKLIST.md step 5).
+5. Add family notes ("Tested by our family") to products the kids have used.
+
+## Recurring jobs (automation)
+Running inside GitHub, no person needed:
+- **IndexNow ping** (`.github/workflows/indexnow.yml`): after every deploy, tells Bing and others which pages changed.
+- **Site check** (`.github/workflows/site-check.yml`, `tools/site-check.mjs`): every Monday and on every push. Fails, and GitHub emails the owner, when a page loses its title, description, canonical tag or H1, has a broken internal link or bad structured data, or drops out of the sitemap.
+
+Run by Claude on a schedule (set up from the main chat). Each one prepares work for Michael and publishes nothing on its own:
+- **Weekly draft (Mondays):** take the next guide from the content queue below, check every product's age range, specs and price on the maker's own page, and push it on a new branch with the page kept noindex, ready for Michael to review and add family notes.
+- **Monthly fact check (1st of the month):** reopen each maker page a guide cites and flag products that are discontinued, renamed or changed in age range or price.
+- **Quarterly scorecard:** once Search Console and GA4 are connected, compare clicks, buy-button clicks and emails with the growth plan's gate, and re-rank the queue.
+- **Holiday prep (each September):** refresh every guide's picks and prices so they are indexed before searches rise in late October.
 
 ## On-page rules for every new guide
 - Title pattern: "[Product type] for Kids Ages X to Y" or "Best [interest] Gifts for [age]". One guide per age band or interest.
