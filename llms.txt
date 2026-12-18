@@ -9,6 +9,9 @@
 - [AI and Coding Kits for Kids Ages 11 to 14](https://stemgiftlab.com/guides/ai-and-coding-kits-ages-11-14.html): AI and coding kits for kids ages 11 to 14: robots and boards that teach Python, machine learning and more, with sources.
 - [Coding Robots for Kids Ages 5 to 7](https://stemgiftlab.com/guides/coding-robots-ages-5-7.html): Coding robots and screen-free coding sets for kids ages 5 to 7, with each maker's stated age range and sources.
 - [Coding Robots for Kids Ages 8 to 10](https://stemgiftlab.com/guides/coding-robots-ages-8-10.html): Coding robots for kids ages 8 to 10 that move from block coding toward Python and JavaScript, with sources.
+- [Best STEM Gifts for 6 Year Olds](https://stemgiftlab.com/guides/stem-gifts-for-6-year-olds.html): STEM gifts for 6 year olds: building sets, a first coding robot and monthly science kits, with each maker's age range and sources.
+- [STEM Subscription Boxes Compared](https://stemgiftlab.com/guides/stem-subscription-boxes.html): KiwiCo, MEL Science, Little Passports and CrunchLabs compared by maker's age range, focus and how often they ship.
+- [Science Fair Project Ideas for Grades 3 to 5](https://stemgiftlab.com/guides/science-fair-projects-grades-3-5.html): 10 easy science fair projects with materials, steps and safety notes.
 
 ## About the site
 - [About](https://stemgiftlab.com/about.html): Who writes STEM Gift Lab, how AI helps with research, and where family experience comes in.
