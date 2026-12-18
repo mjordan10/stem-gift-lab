@@ -56,8 +56,8 @@ These are steps only the site owner can do. Nothing here has been done yet.
 
 ## 8. Google Analytics 4
 
-- [ ] Create a GA4 property and web data stream.
-- [ ] Add the GA4 tag to every page. This adds an external script, so update the README note on external scripts.
+- [x] (Dec 18) Create a GA4 property and web data stream. Property "STEM Gift Lab", G-CH1HRZYWJ3.
+- [x] (Dec 18) Add the GA4 tag to every page, with a consent banner for EU/UK/CH. README note updated.
 - [x] (Dec 16) privacy.html added; update it before analytics or ads go on. Add a privacy policy page that covers analytics, cookies and affiliate links, and add a cookie notice if your audience or laws require one.
 
 ## 9. Later: display ads

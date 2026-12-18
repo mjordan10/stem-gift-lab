@@ -19,7 +19,7 @@ assets/site.js                               Mobile menu, draft-only buy button 
 README.md, CONTENT-PIPELINE.md, LAUNCH-CHECKLIST.md
 ```
 
-Plain HTML, CSS and vanilla JS. No build step, no CDN, no external scripts or fonts. `index.html` sits at the repo root so GitHub Pages can serve it directly.
+Plain HTML, CSS and vanilla JS. No build step, no CDN, no external fonts; the only external script is the Google Analytics tag (G-CH1HRZYWJ3). `index.html` sits at the repo root so GitHub Pages can serve it directly.
 
 Each page repeats the same header and footer. If you change the nav, change it on every page.
 
