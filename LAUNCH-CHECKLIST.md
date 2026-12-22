@@ -36,7 +36,7 @@ These are steps only the site owner can do. Nothing here has been done yet.
 - [ ] Apply to the Amazon Associates program yourself. Check the current Operating Agreement and program policies, including the rules on how links and disclosures must appear.
 - [ ] Amazon reviews new accounts after they make qualifying sales within a set window. Check the current terms so the account isn't closed before review.
 - [ ] Commission for Toys was 3% per Amazon's rate page when this draft was made: https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ/ . Rates can change.
-- [x] Replace each buy button's link with your Associates link (Dec 21: 19 hardware buttons now go to Amazon with tag whewbiks-20; Osmo uses an Amazon search link until its iPad listing is confirmed. Subscription boxes still point to makers until Impact/CJ approve; find them with `grep -rn 'data-affiliate="maker"' .`).
+- [x] Replace each buy button's link with your Associates link (Dec 21: 19 hardware buttons now go to Amazon with tag stemgiftlab-20 (own tracking ID since Dec 22, so earnings split from whewbiks); Osmo uses an Amazon search link until its iPad listing is confirmed. Subscription boxes still point to makers until Impact/CJ approve; find them with `grep -rn 'data-affiliate="maker"' .`).
 - [ ] Do not add prices to the pages unless you follow Amazon's rules for showing them.
 - [ ] Keep the statement "As an Amazon Associate I earn from qualifying purchases." on the site (it's in every footer and on disclosure.html).
 
