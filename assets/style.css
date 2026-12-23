@@ -309,3 +309,27 @@ th { background: var(--accent-soft); }
   .signup-row button, .signup-row button:hover { color: #0d1a1a; }
 }
 .signup-note { font-size: .875rem; color: var(--muted); margin: .5rem 0 0; }
+
+/* Pick cards, Dec 2026 design: badges, best for line, bold buy button, discreet disclosure */
+:root { --sun: #ffb400; --sun-dark: #e6a200; --coral: #ff6f59; --ink-strong: #22313a; }
+.product { border: 2px solid var(--ink-strong); box-shadow: 0 3px 0 var(--ink-strong); }
+@media (prefers-color-scheme: dark) { .product { border-color: var(--border); box-shadow: none; } }
+.badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem; }
+.badge { display: inline-block; font-size: 0.85rem; font-weight: 700; padding: 0.15rem 0.6rem; border-radius: 6px; background: var(--accent-soft); color: var(--accent-dark); }
+.best-for { font-size: 1.05rem; }
+.buy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin: 1rem 0 0.25rem; }
+.buy-row .buy-status { flex-basis: 100%; margin-top: 0; }
+.buy { background: var(--sun); color: #1d2330; font-size: 1.05rem; padding: 0.75rem 1.4rem; border-radius: 10px; }
+.buy:hover { background: var(--sun-dark); color: #1d2330; }
+@media (prefers-color-scheme: dark) { .buy, .buy:hover { color: #1d2330; } }
+.buy-alt { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border: 2px solid currentColor; border-radius: 10px; font-weight: 700; text-decoration: none; color: var(--text); }
+.buy-alt:hover { color: var(--accent); }
+.buy-sm { font-size: 0.9rem; padding: 0.5rem 0.9rem; white-space: nowrap; }
+.paid-note { font-size: 0.8rem; color: var(--muted); margin: 0 0 0.75rem; }
+.maker-says { margin: 0.5rem 0; }
+.maker-says summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.disclosure-line { font-size: 0.85rem; color: var(--muted); margin: 0.25rem 0 1rem; }
+.age-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0 1rem; }
+.age-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border: 2px solid var(--ink-strong); border-radius: 12px; font-weight: 700; text-decoration: none; color: var(--text); background: var(--surface); }
+@media (prefers-color-scheme: dark) { .age-chips a { border-color: var(--border); } }
+.age-chips a[aria-current] { background: var(--coral); border-color: var(--coral); color: #fff; }
