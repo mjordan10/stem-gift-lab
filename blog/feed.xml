@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>STEM Gift Lab blog</title>
+<link>https://stemgiftlab.com/blog/</link>
+<atom:link href="https://stemgiftlab.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<description>STEM gift ideas by age, coding toys explained, and simple science activities for kids, from a parent who tries them at home.</description>
+<language>en-us</language>
+<item><title>How to get kids to actually use their new STEM toys</title><link>https://stemgiftlab.com/blog/new-stem-toys-after-the-holidays.html</link><guid>https://stemgiftlab.com/blog/new-stem-toys-after-the-holidays.html</guid><pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate><description>Got a robot or science kit for the holidays? A simple first-week plan so new STEM toys get played with, not shelved, plus what to do if a kid loses interest.</description></item>
+<item><title>Screen-free coding toys for kids: 5 picks by age</title><link>https://stemgiftlab.com/blog/screen-free-coding-toys-for-kids.html</link><guid>https://stemgiftlab.com/blog/screen-free-coding-toys-for-kids.html</guid><pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate><description>Five screen-free coding toys for kids ages 4 to 10, from a robot mouse to a coding chameleon, with what each one needs and who it suits best.</description></item>
+</channel>
+</rss>
