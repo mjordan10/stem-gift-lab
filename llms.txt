@@ -20,3 +20,20 @@
 - [Disclosure](https://stemgiftlab.com/disclosure.html): How STEM Gift Lab makes money, including the Amazon Associates statement.
 - [How we pick](https://stemgiftlab.com/how-we-pick.html): How STEM Gift Lab chooses and describes coding robots, STEM kits and AI kits.
 - [Privacy policy](https://stemgiftlab.com/privacy.html): What STEM Gift Lab collects and what it doesn't: no accounts, no analytics or ad cookies yet, and how affiliate links work.
+
+<!-- i18n:languages -->
+## Other languages
+
+The site is also published in these languages. Each page has the same path under the language folder (for example https://stemgiftlab.com/de/), and every page lists its versions in hreflang links.
+
+- [中文](https://stemgiftlab.com/zh/): zh-Hans
+- [हिन्दी](https://stemgiftlab.com/hi/): hi
+- [Español](https://stemgiftlab.com/es/): es
+- [العربية](https://stemgiftlab.com/ar/): ar
+- [Français](https://stemgiftlab.com/fr/): fr
+- [বাংলা](https://stemgiftlab.com/bn/): bn
+- [Português](https://stemgiftlab.com/pt/): pt
+- [Русский](https://stemgiftlab.com/ru/): ru
+- [Bahasa Indonesia](https://stemgiftlab.com/id/): id
+- [Deutsch](https://stemgiftlab.com/de/): de
+<!-- /i18n:languages -->
