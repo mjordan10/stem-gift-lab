@@ -11,7 +11,9 @@
 - [Coding Robots for Kids Ages 8 to 10](https://stemgiftlab.com/guides/coding-robots-ages-8-10.html): Coding robots for kids ages 8 to 10 that move from block coding toward Python and JavaScript, with sources.
 - [Best STEM Gifts for 6 Year Olds](https://stemgiftlab.com/guides/stem-gifts-for-6-year-olds.html): STEM gifts for 6 year olds: building sets, a first coding robot and monthly science kits, with each maker's age range and sources.
 - [STEM Subscription Boxes Compared](https://stemgiftlab.com/guides/stem-subscription-boxes.html): KiwiCo, MEL Science, Little Passports and CrunchLabs compared by maker's age range, focus and how often they ship.
-- [Science Fair Project Ideas for Grades 3 to 5](https://stemgiftlab.com/guides/science-fair-projects-grades-3-5.html): 10 easy science fair projects with materials, steps and safety notes.
+- [Easy Science Fair Projects for Kindergarten to 2nd Grade](https://stemgiftlab.com/guides/science-fair-projects-grades-k-2.html): 10 simple science fair projects for kindergarten, 1st and 2nd grade, with steps and safety notes.
+- [Science Fair Project Ideas for Grades 3 to 5](https://stemgiftlab.com/guides/science-fair-projects-grades-3-5.html): 10 easy science fair projects for 3rd, 4th and 5th grade with materials, steps and safety notes.
+- [Middle School Science Fair Project Ideas for Grades 6 to 8](https://stemgiftlab.com/guides/science-fair-projects-grades-6-8.html): 10 middle school science fair projects with variables, steps, safety notes and what judges look for.
 
 ## About the site
 - [About](https://stemgiftlab.com/about.html): Who writes STEM Gift Lab, how AI helps with research, and where family experience comes in.
