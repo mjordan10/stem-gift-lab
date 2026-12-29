@@ -45,7 +45,7 @@ const SITES = {
     signupFix: h => h.replace(/<h2 id="signup-heading">[^<]*<\/h2>/, '<h2 id="signup-heading">Get tax-deadline reminders</h2>'),
   },
   'stemgiftlab.com': {
-    name: 'STEM Gift Lab', key: 'stem_gift_lab', ref: 'guides/stem-subscription-boxes.html', signup: true,
+    name: 'STEM Gift Lab', key: 'stem_gift_lab', ref: 'guides/stem-subscription-boxes.html', signup: true, dark: true,
     author: 'Michael Jordan', authorUrl: '/about.html',
     blogTitle: 'STEM Gift Lab blog: STEM gift ideas and activities for kids',
     blogH1: 'The STEM Gift Lab blog',
@@ -102,6 +102,10 @@ const ANALYTICS = pick(/<script src="\/(?:js|assets(?:\/js)?)\/analytics\.js" de
 const ORG = { '@type': 'Organization', '@id': ORIGIN + '/#org', name: S.name, url: ORIGIN + '/', logo: ORIGIN + '/og-image.png' };
 const SITE = { '@type': 'WebSite', '@id': ORIGIN + '/#website', name: S.name, url: ORIGIN + '/', publisher: { '@id': ORIGIN + '/#org' }, inLanguage: 'en' };
 
+// The boxes and small text in page() have fixed light colors. On sites whose stylesheet has a dark mode (dark: true),
+// switch them to the stylesheet's own colors there, so the text stays readable.
+const DARK_CSS = '@media (prefers-color-scheme:dark){.quick-answer,.blog-cta{background:var(--surface);border-color:var(--border)}.quick-answer{border-left-color:var(--accent)}.post-meta{color:var(--muted)}.post-tag{color:var(--accent)}}';
+
 function page({ pageType, title, desc, url, ogType, ld, main, noindex }) {
   return `<!doctype html>
 <html lang="en">
@@ -130,7 +134,7 @@ ${noindex ? '  <meta name="robots" content="noindex">\n' : ''}  <link rel="canon
   <meta name="twitter:image" content="${ORIGIN}/og-image.png">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [ORG, SITE, ...ld] })}</script>
   ${HEAD_EXTRA.join('\n  ')}
-  <style>.post-meta{color:#555;font-size:.95em;margin:.25em 0 1em}.quick-answer{border-left:4px solid #0b5cad;background:#f3f7fc;padding:12px 16px;margin:1em 0 1.5em;border-radius:4px}.quick-answer p{margin:.3em 0}.blog-cta{border:1px solid #cfd8e3;border-radius:8px;padding:14px 16px;margin:1.5em 0;background:#fafcff}.blog-cta a.cta-btn{display:inline-block;margin-top:6px;background:#0b5cad;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}.blog-cta a.cta-btn:hover{filter:brightness(1.1)}.post-list{list-style:none;padding:0}.post-list li{margin:0 0 1.4em}.post-list h2{font-size:1.15em;margin:.1em 0}.post-list p{margin:.2em 0}.post-tag{font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:#0b5cad}.faq details{margin:.5em 0}.faq summary{cursor:pointer;font-weight:600}</style>
+  <style>.post-meta{color:#555;font-size:.95em;margin:.25em 0 1em}.quick-answer{border-left:4px solid #0b5cad;background:#f3f7fc;padding:12px 16px;margin:1em 0 1.5em;border-radius:4px}.quick-answer p{margin:.3em 0}.blog-cta{border:1px solid #cfd8e3;border-radius:8px;padding:14px 16px;margin:1.5em 0;background:#fafcff}.blog-cta a.cta-btn{display:inline-block;margin-top:6px;background:#0b5cad;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}.blog-cta a.cta-btn:hover{filter:brightness(1.1)}.post-list{list-style:none;padding:0}.post-list li{margin:0 0 1.4em}.post-list h2{font-size:1.15em;margin:.1em 0}.post-list p{margin:.2em 0}.post-tag{font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:#0b5cad}.faq details{margin:.5em 0}.faq summary{cursor:pointer;font-weight:600}${S.dark ? DARK_CSS : ''}</style>
 </head>
 <body>
   ${HEADER}
