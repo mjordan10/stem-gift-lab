@@ -57,7 +57,7 @@ const SITES = {
     disclosure: '<p class="disclosure-line">We may earn a commission from store links, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. <a href="/disclosure.html">How we make money</a>.</p>',
   },
   'aistackreview.ai': {
-    name: 'AI Stack Review', key: 'ai_stack_review', ref: 'reviews/murf.html', signup: false,
+    name: 'AI Stack Review', key: 'ai_stack_review', ref: 'reviews/murf.html', signup: false, dark: true,
     author: 'Michael Jordan', authorUrl: '/about.html',
     blogTitle: 'AI Stack Review blog: AI tools for small teams, tested',
     blogH1: 'The AI Stack Review blog',
