@@ -55,16 +55,44 @@
     }
     return 'other';
   }
-  // Product name for an affiliate link: data-product, its hidden "for X" text, "Try X" wording, its card's heading, or the link text.
+  // Product name for an affiliate link, so affiliate_click names the tool or product and never a page section
+  // ("Verdict", "Short answer") or nothing. Order: data-product,
+  // hidden "for X" text, its product card's heading, a known link address, "Try X" style wording, the link text, then the
+  // link's site. tools/i18n.mjs names translated links the same way. Add new programs to PRODUCTS: [host, path start, name].
+  var PRODUCTS = [
+    ["melscience.com", "", "MEL STEM"],
+    ["crunchlabs.com", "/products/build-box", "CrunchLabs Build Box"],
+    ["crunchlabs.com", "/products/hack-pack", "CrunchLabs Hack Pack"],
+    ["crunchlabs.com", "", "CrunchLabs"],
+    ["kiwico.com", "/kiwi", "Kiwi Crate"],
+    ["kiwico.com", "", "KiwiCo"],
+    ["littlepassports.com", "/subscription/science-junior", "Little Passports Science Junior"],
+    ["littlepassports.com", "/subscription/science-expeditions", "Little Passports Science Expeditions"],
+    ["littlepassports.com", "", "Little Passports"]
+  ];
+  var PRODUCTS_FIRST = false;
+  var WORDING = /^(?:Try|Get|Visit|Start with|Start an?|See(?: the)?|Shop|Check out)\s+(.+?)(?:\s+(?:for free|free trial|free|trial|on the maker's site|on Amazon))?$/i;
+  function knownProduct(a) {
+    var host = (a.hostname || '').replace(/^www\./, '').toLowerCase(), p = a.pathname || '/';
+    for (var i = 0; i < PRODUCTS.length; i++) {
+      var r = PRODUCTS[i];
+      if ((host === r[0] || host.slice(-r[0].length - 1) === '.' + r[0]) && p.indexOf(r[1]) === 0) return r[2];
+    }
+    return '';
+  }
   function productName(a) {
+    var known = knownProduct(a);
+    if (PRODUCTS_FIRST && known) return known;
     if (a.getAttribute('data-product')) return a.getAttribute('data-product');
     var hidden = a.querySelector('.visually-hidden');
-    if (hidden) return text(hidden).replace(/^for\s+/i, '');
-    var m = text(a).match(/^(?:Try|Get|Visit|Start with)\s+(.+)$/i); // "Try Gamma" buttons on AI Stack Review
-    if (m) return m[1];
-    var card = a.closest('article, li, tr, section');
+    if (hidden && text(hidden)) return text(hidden).replace(/^for\s+/i, '');
+    var card = a.closest('article.product');
     var h = card && card.querySelector('h2, h3, h4');
-    return h ? text(h) : text(a);
+    if (h && text(h)) return text(h);
+    if (known) return known;
+    var m = text(a).match(WORDING);
+    if (m) return m[1];
+    return text(a) || (a.hostname || '').replace(/^www\./, '');
   }
 
   // ---------- Links ----------
